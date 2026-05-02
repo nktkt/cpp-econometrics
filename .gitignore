@@ -1,0 +1,8 @@
+*.o
+*.a
+*.dSYM/
+bin/
+.DS_Store
+.vscode/
+.idea/
+compile_commands.json
